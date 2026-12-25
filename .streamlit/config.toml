@@ -1,0 +1,6 @@
+[server]
+address = "localhost"  # the app fetches any URL it is given, so keep it off the network
+headless = true
+
+[browser]
+gatherUsageStats = false
